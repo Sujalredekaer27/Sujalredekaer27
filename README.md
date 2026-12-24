@@ -77,7 +77,7 @@ Built as team lead (team of 4) in a 24-hour hackathon, finishing in the top 30 o
 
 ![Streak stats](https://streak-stats.demolab.com/?user=Sujalredekaer27&hide_border=true)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Sujalredekaer27&hide_border=true&area=true)
+[![Contribution graph](https://ghchart.rshah.org/7c3aed/Sujalredekaer27)](https://github.com/Sujalredekaer27)
 
 </div>
 
